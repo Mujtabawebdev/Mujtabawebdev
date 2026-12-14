@@ -1,164 +1,130 @@
-# Hi 👋, I'm Muhammad Mujtaba
+<div align="center">
 
-### Full Stack MERN Developer | AI/RAG Enthusiast | React • Node.js • PostgreSQL
+<!-- Replace this banner URL with your own uploaded GitHub repository banner if desired. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,45:30105E,100:0077FF&height=220&section=header&text=Muhammad%20Mujtaba&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%2FRAG%20Enthusiast&descAlignY=58&descSize=18" alt="Muhammad Mujtaba profile banner" width="100%" />
 
-I'm a Full Stack Developer from **Lahore, Pakistan**, passionate about building scalable web applications and exploring AI-powered software. I enjoy creating clean, production-ready applications using modern JavaScript technologies and recently started building **Retrieval-Augmented Generation (RAG)** systems with LangChain and Google Gemini.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=9B6BFF&center=true&vCenter=true&width=700&lines=Full+Stack+MERN+Developer;Building+AI-powered+applications;Working+with+RAG%2C+LangChain+%26+Gemini;Turning+ideas+into+scalable+solutions" alt="Typing introduction" />
+</a>
+
+<p>
+  <a href="https://github.com/Mujtabawebdev"><img src="https://komarev.com/ghpvc/?username=Mujtabawebdev&style=for-the-badge&color=7c3aed" alt="Profile views" /></a>
+  <a href="https://github.com/Mujtabawebdev?tab=followers"><img src="https://img.shields.io/github/followers/Mujtabawebdev?style=for-the-badge&logo=github&color=2563eb" alt="GitHub followers" /></a>
+  <a href="https://github.com/Mujtabawebdev?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-Explore-111827?style=for-the-badge&logo=github" alt="Repositories" /></a>
+</p>
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
+
+I'm a Full Stack Developer from **Lahore, Pakistan**, passionate about building scalable web applications and exploring AI-powered software. I enjoy creating clean, production-ready applications using modern JavaScript technologies and building **Retrieval-Augmented Generation (RAG)** systems.
 
 - 💻 Full Stack MERN Developer with 1+ years of experience
-- 🤖 Building AI-powered applications using RAG, LangChain & Google Gemini
-- 🌱 Currently learning advanced LLM Engineering and System Design
-- 🔥 Passionate about React, Node.js, PostgreSQL, and AI
-- 📫 Reach me: **mujtabanaveed13@gmail.com**
-
----
+- 🤖 Building AI-powered applications with RAG, LangChain and Google Gemini
+- 🧩 Interested in backend engineering, database design and practical AI integration
+- 📫 Email: **[mujtabanaveed13@gmail.com](mailto:mujtabanaveed13@gmail.com)**
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: https://linkedin.com/in/muhammad-mujtaba-dev
-- 💻 GitHub: https://github.com/Mujtabawebdev
+<p align="left">
+  <a href="https://linkedin.com/in/muhammad-mujtaba-dev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Mujtabawebdev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:mujtabanaveed13@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+## 🛠️ Tech Stack
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,redux,tailwind,bootstrap,nextjs,html,css" alt="Frontend technologies" />
+</p>
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,redis" alt="Backend technologies" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
+
+### Databases & ORM
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma" alt="Database technologies" />
+</p>
+
+### AI / LLM
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
+</p>
+
+**AI concepts:** Retrieval-Augmented Generation (RAG) · Chunking · Vector Embeddings · Semantic Search · Prompt Engineering
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" alt="Developer tools" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+</p>
 
 ---
 
-# 💻 Tech Stack
+## 📊 GitHub Analytics
 
-## Frontend
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mujtabawebdev&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=E5E7EB" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujtabawebdev&layout=compact&langs_count=8&hide_border=true&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Most used languages" />
+</div>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Mujtabawebdev&theme=midnight-purple&hide_border=true&background=0D1117&ring=A78BFA&fire=60A5FA&currStreakLabel=E5E7EB" alt="GitHub contribution streak" />
+</div>
 
----
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mujtabawebdev&bg_color=0D1117&color=E5E7EB&line=8B5CF6&point=60A5FA&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+</div>
 
-## Backend
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
-
----
-
-## Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Mujtabawebdev&theme=discord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" width="100%" />
+</div>
 
 ---
 
-## AI / LLM
+## 🚀 Featured Projects
 
-- Retrieval-Augmented Generation (RAG)
-- LangChain
-- Google Gemini
-- Hugging Face Transformers
-- Prompt Engineering
-- Vector Embeddings
-- Semantic Search
-- pgvector
+### 🐾 Pets Veta
+A pet-care marketplace and veterinary appointment platform.
 
----
+- Pet doctor appointment booking
+- Pet food and accessories marketplace
+- Role-based experiences for users, doctors, sellers and admins
+- AI Pet Assistant powered by a RAG pipeline
 
-## Tools
+**Tech:** React · TypeScript · Tailwind CSS · Node.js · Express · PostgreSQL · Prisma · LangChain · Google Gemini · pgvector
 
-Git • GitHub • Docker • Postman • Axios • Cloudinary • Socket.IO • Multer • Nodemailer • VS Code • pgAdmin • MongoDB Compass
+### 🤖 AI Pet Assistant (RAG)
+An AI assistant designed to answer pet-care questions using a Retrieval-Augmented Generation pipeline.
 
----
-
-# 🚀 Featured Projects
-
-## 🐾 Pets Veta
-
-A complete Pet Care Marketplace and Vet Appointment Platform.
-
-### Features
-
-- Multi-role Authentication
-- Marketplace
-- Appointment Booking
-- Stripe Payments
-- AI Pet Assistant
-- Admin Dashboard
-- Doctor Dashboard
-- Seller Dashboard
-- Cloudinary Uploads
-- JWT Authentication
-
-### Tech Stack
-
-React • TypeScript • Tailwind CSS • Node.js • Express • PostgreSQL • Prisma • Stripe • LangChain • Google Gemini • pgvector
+**Pipeline:** Documents → Chunking → Hugging Face Embeddings → pgvector → Semantic Search → LangChain → Google Gemini → AI Response
 
 ---
 
-## 🤖 AI Pet Assistant (RAG)
+## 🐍 Contribution Snake
 
-Built an AI chatbot capable of answering pet-care questions using Retrieval-Augmented Generation.
-
-### Pipeline
-
-Markdown Documents
-
-⬇️
-
-Chunking
-
-⬇️
-
-Embeddings (Hugging Face)
-
-⬇️
-
-pgvector Storage
-
-⬇️
-
-Semantic Search
-
-⬇️
-
-LangChain
-
-⬇️
-
-Google Gemini
-
-⬇️
-
-AI Response
-
-----
-
-# 📚 Currently Learning
-
-- Advanced RAG Architectures
-- Agentic AI
-- Multi-Agent Systems
-- LangGraph
-- MCP
-- Vector Databases
-- System Design
-- Kubernetes
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+</div>
 
 ---
 
-# 🎯 Goals for 2026
+<div align="center">
 
-- Become an AI Full Stack Engineer
-- Build Production-ready AI Applications
-- Contribute to Open Source
-- Master System Design
-- Learn Kubernetes & Cloud Deployment
+### ✨ Thanks for visiting my profile!
 
----
+**Let's build something amazing together.** 🚀
 
-## ⚡ Fun Fact
-
-I love solving real-world problems by combining Full Stack Development with Artificial Intelligence.
+</div>
