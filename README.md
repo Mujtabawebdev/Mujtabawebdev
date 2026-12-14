@@ -30,42 +30,13 @@
 
 <br/>
 
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📞 SMARTCALL.AI
-`🛠️ In development • Final Year Project`
-
-A multi-tenant SaaS **AI receptionist** that answers business phone calls using only the business's own documents.
-
-- 🎙️ Real-time calls via Twilio + Deepgram
-- 🔒 Tenant isolation with PostgreSQL RLS
-- 🔎 Custom retrieval & escalation engine
-- 📋 Lead capture, bookings & call logs
-
-**Stack:** `Node.js` `Express` `Next.js` `PostgreSQL` `pgvector` `Redis` `FastAPI` `OpenAI`
-
-</td>
-<td width="50%" valign="top">
-
-### 🐾 Pets Veta
-`🟢 Full stack platform`
-
-A pet-care marketplace and **vet appointment** platform with an AI assistant.
-
-- 🩺 Doctor appointment booking
-- 🛒 Pet food & accessories store
-- 👥 Roles: users, doctors, sellers, admins
-- 🤖 RAG-powered Pet Assistant
-
-**Stack:** `React` `TypeScript` `Tailwind` `Node.js` `Prisma` `PostgreSQL` `LangChain` `Gemini`
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/projects.svg" width="100%" alt="Featured projects: SMARTCALL.AI, a multi-tenant AI receptionist platform (in development), and Pets Veta, a pet-care marketplace and vet appointment platform with a RAG assistant." />
+</div>
 
 <details>
 <summary><b>🤖 How my AI Pet Assistant works (click to open)</b></summary>
@@ -86,7 +57,7 @@ A pet-care marketplace and **vet appointment** platform with an AI assistant.
 
 </details>
 
-<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🛠️ Tech Stack
 
@@ -113,18 +84,18 @@ A pet-care marketplace and **vet appointment** platform with an AI assistant.
 
 </div>
 
-<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mujtabawebdev&show_icons=true&hide_border=true&rank_icon=github&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=E5E7EB" alt="stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujtabawebdev&layout=compact&langs_count=8&hide_border=true&theme=midnight-purple&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mujtabawebdev&show_icons=true&rank_icon=github&bg_color=30,1b1145,0a1a3a&border_color=7c3aed&border_radius=16&title_color=c4b5fd&icon_color=38bdf8&text_color=e2e8f0" alt="stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujtabawebdev&layout=compact&langs_count=8&bg_color=30,1b1145,0a1a3a&border_color=7c3aed&border_radius=16&title_color=c4b5fd&text_color=e2e8f0" alt="languages" />
   <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=Mujtabawebdev&theme=midnight-purple&hide_border=true&background=0D1117&ring=A78BFA&fire=60A5FA&currStreakLabel=E5E7EB" alt="streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=Mujtabawebdev&background=30,1b1145,0a1a3a&stroke=7c3aed&ring=c4b5fd&fire=38bdf8&currStreakLabel=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c4b5fd&dates=94a3b8&border_radius=16" alt="streak" />
 </div>
 
-<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🐍 Contribution Snake
 
@@ -132,7 +103,7 @@ A pet-care marketplace and **vet appointment** platform with an AI assistant.
   <img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/output/github-contribution-grid-snake-dark.svg" alt="snake" width="100%" />
 </div>
 
-<br/>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 💌 Let's Connect
 
