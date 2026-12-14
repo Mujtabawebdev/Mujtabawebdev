@@ -100,7 +100,11 @@
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/output/github-contribution-grid-snake-dark.svg" alt="snake" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
