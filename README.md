@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7C3AED,50:4F46E5,100:0EA5E9&height=260&section=header&text=Muhammad%20Mujtaba&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20%2F%20RAG%20Builder&descAlignY=60&descSize=18" width="100%" alt="banner" />
+<img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/main/assets/banner.svg" width="100%" alt="Muhammad Mujtaba, Full Stack Developer and AI / RAG Builder" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=45&lines=Hi+there!+%F0%9F%91%8B+I'm+Mujtaba;Full+Stack+MERN+Developer+%F0%9F%92%BB;I+teach+machines+to+answer+phone+calls+%F0%9F%93%9E;RAG+%C2%B7+Voice+AI+%C2%B7+LLMs+%F0%9F%A4%96;Coffee+%E2%98%95+%E2%86%92+Code+%E2%86%92+Ship+%F0%9F%9A%80" alt="typing" />
@@ -24,28 +24,9 @@
 
 ## 🌸 About Me
 
-> *"Good software is quiet. It just works, and people forget it's there."*
-
-I'm a Full Stack Developer from Lahore who loves turning ideas into clean, scalable products. I work mostly with the **MERN stack and PostgreSQL**, and I'm especially curious about adding **practical AI** (RAG, voice agents, LLMs) to real applications.
-
-<table>
-<tr>
-<td>
-
-💻 **1+ year** of full stack experience<br/>
-🤖 Building with **RAG, LangChain & Gemini**<br/>
-🎓 BSCS student, University of Education, Lahore
-
-</td>
-<td>
-
-🌱 Learning: **hybrid search, reranking, voice pipelines**<br/>
-🧩 Into: backend design, databases, applied AI<br/>
-📫 Open to: **freelance & collaborations**
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/main/assets/about.svg" width="100%" alt="About Muhammad Mujtaba: Full Stack Developer from Lahore, working with MERN, PostgreSQL, RAG and voice AI. Open to freelance and collaborations." />
+</div>
 
 <br/>
 
