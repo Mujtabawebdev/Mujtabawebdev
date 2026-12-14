@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/main/assets/banner.svg" width="100%" alt="Muhammad Mujtaba, Full Stack Developer and AI / RAG Builder" />
+<img src="assets/banner.svg" width="100%" alt="Muhammad Mujtaba, Full Stack Developer and AI / RAG Builder" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=45&lines=Hi+there!+%F0%9F%91%8B+I'm+Mujtaba;Full+Stack+MERN+Developer+%F0%9F%92%BB;I+teach+machines+to+answer+phone+calls+%F0%9F%93%9E;RAG+%C2%B7+Voice+AI+%C2%B7+LLMs+%F0%9F%A4%96;Coffee+%E2%98%95+%E2%86%92+Code+%E2%86%92+Ship+%F0%9F%9A%80" alt="typing" />
@@ -25,7 +25,7 @@
 ## 🌸 About Me
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Mujtabawebdev/Mujtabawebdev/main/assets/about.svg" width="100%" alt="About Muhammad Mujtaba: Full Stack Developer from Lahore, working with MERN, PostgreSQL, RAG and voice AI. Open to freelance and collaborations." />
+  <img src="assets/about.svg" width="100%" alt="About Muhammad Mujtaba: Full Stack Developer from Lahore, working with MERN, PostgreSQL, RAG and voice AI. Open to freelance and collaborations." />
 </div>
 
 <br/>
